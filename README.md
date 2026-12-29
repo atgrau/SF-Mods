@@ -26,7 +26,7 @@ Skipping the walk, the takeoff or space travel can be charged in credits or heal
 
 Better food and drink keep you fed and hydrated for longer: 15, 30 or 60 minutes, by quality. SFSE is not needed.
 
-[Website](https://atgrau.github.io/SF-MealQuality/) · [Download](https://github.com/atgrau/SF-MealQuality/releases/latest) · [Source](https://github.com/atgrau/SF-MealQuality)
+[Website](https://atgrau.github.io/SF-MealQuality/) · [Download](https://github.com/atgrau/SF-MealQuality/releases/latest) · [Nexus Mods](https://www.nexusmods.com/starfield/mods/19318) · [Source](https://github.com/atgrau/SF-MealQuality)
 
 ## [Out of Stock](https://github.com/atgrau/SF-OutOfStock)
 
@@ -34,7 +34,7 @@ Better food and drink keep you fed and hydrated for longer: 15, 30 or 60 minutes
 
 Vendors rarely stock resources, and trade them at twice the price. Explore, mine and build outposts to get what you need. SFSE is not needed.
 
-[Website](https://atgrau.github.io/SF-OutOfStock/) · [Download](https://github.com/atgrau/SF-OutOfStock/releases/latest) · [Source](https://github.com/atgrau/SF-OutOfStock)
+[Website](https://atgrau.github.io/SF-OutOfStock/) · [Download](https://github.com/atgrau/SF-OutOfStock/releases/latest) · [Nexus Mods](https://www.nexusmods.com/starfield/mods/19307) · [Source](https://github.com/atgrau/SF-OutOfStock)
 
 ## [Achievement Friendly](https://github.com/atgrau/SF-AchievementFriendly)
 
