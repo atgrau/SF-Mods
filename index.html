@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfield mods · Albert Grau</title>
+<meta name="description" content="Starfield mods by Albert Grau: HUD, fast travel, food, vendors and achievements.">
+<meta property="og:title" content="Starfield mods · Albert Grau">
+<meta property="og:description" content="HUD, fast travel, food, vendors and achievements.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://atgrau.github.io/SF-Mods/">
+<meta property="og:image" content="https://atgrau.github.io/SF-Mods/img/essentialshud.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --bg:#05080d; --panel:#0b1119; --line:#1b2633; --text:#e6e9ec; --muted:#8e9ba8; --cream:#ece8e1;
+  --font:"Bahnschrift","DIN Alternate","Barlow","Segoe UI",system-ui,sans-serif;
+  --display:"Arial Black","Archivo Black","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+
+nav{border-bottom:1px solid var(--line)}
+nav .in{max-width:1148px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:24px}
+nav .brand{font-weight:700;font-size:16px;margin-right:auto}
+nav a.l{color:var(--muted);font-size:15px}
+nav a.l:hover{color:var(--text)}
+.langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:4px;padding:2px}
+.langs button{background:none;border:0;color:var(--muted);font:600 12px var(--font);letter-spacing:.06em;padding:5px 7px;border-radius:3px;cursor:pointer}
+.langs button:hover{color:var(--text)}
+.langs button[aria-pressed="true"]{background:var(--cream);color:#0b1119}
+
+header{max-width:1148px;margin:0 auto;padding:52px 24px 44px;display:grid;grid-template-columns:auto minmax(0,400px);justify-content:space-between;align-items:end;gap:24px 48px}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(38px,7.4vw,84px);line-height:.98;letter-spacing:-.02em;text-transform:uppercase;color:var(--cream);margin:0}
+header p{margin:0;font-size:19px;color:#c9d0d6;text-wrap:pretty}
+.stripe{height:16px;background:linear-gradient(#2f5a94 0 25%,#e9b64a 25% 50%,#e0702f 50% 75%,#c8242f 75%)}
+
+main{max-width:1148px;margin:0 auto;padding:48px 24px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px}
+.mod:first-child{grid-column:1/-1}
+.poster{display:block;border-radius:6px;overflow:hidden;background:var(--panel);box-shadow:0 0 0 1px var(--line);transition:box-shadow .15s}
+.poster img{display:block;width:100%;height:auto}
+.poster:hover{box-shadow:0 0 0 2px var(--accent)}
+.mod h2{font-size:25px;line-height:1.2;font-weight:600;margin:18px 0 6px}
+.mod h2 a:hover{color:var(--accent)}
+.mod p{margin:0;max-width:62ch;color:#c9d0d6;text-wrap:pretty}
+.mod p.req{color:var(--muted);font-size:15px;margin-top:6px}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:12px;font-weight:600}
+.links a{color:var(--accent);padding:4px 0}
+.links a:hover{text-decoration:underline;text-underline-offset:4px}
+
+footer{max-width:1148px;margin:72px auto 0;padding:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
+
+@media (max-width:760px){
+  header{grid-template-columns:minmax(0,1fr);padding:36px 24px 32px}
+  main{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:36px}
+  nav .in{gap:14px;padding:12px 16px}
+}
+@media (max-width:400px){nav .brand{font-size:14px}.langs button{padding:5px}}
+@media (prefers-reduced-motion:reduce){.poster{transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <span class="brand">Albert Grau</span>
+  <a class="l" href="https://github.com/atgrau">GitHub</a>
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="es">ES</button>
+    <button type="button" data-lang="fr">FR</button>
+    <button type="button" data-lang="de">DE</button>
+    <button type="button" data-lang="it">IT</button>
+  </div>
+</div></nav>
+
+<header>
+  <h1>Starfield<br>Mods</h1>
+  <p data-i18n="lead">HUD, fast travel, food, vendors and achievements. Each mod is separate: install only the ones you want.</p>
+</header>
+<div class="stripe"></div>
+
+<!-- To add a mod: copy an <article>, put its poster (1536x674) in img/ and add its text to the 5 languages of I18N.
+     data-poster is for posters with one image per language: img/<name>_<lang>.jpg -->
+<main>
+
+<article class="mod" style="--accent:#3fe08a">
+  <a class="poster" href="https://atgrau.github.io/SF-EssentialsHUD/"><img src="img/essentialshud.jpg" width="1536" height="674" alt="Essentials HUD"></a>
+  <h2><a href="https://atgrau.github.io/SF-EssentialsHUD/">Essentials HUD</a></h2>
+  <p data-i18n="ehud">Food, drink and rest left, aid effects, weight, suit protection, contraband and ship cargo, on your HUD.</p>
+  <p class="req" data-i18n="sfse">Requires SFSE and Address Library</p>
+  <div class="links">
+    <a href="https://atgrau.github.io/SF-EssentialsHUD/" data-i18n="web">Website</a>
+    <a href="https://github.com/atgrau/SF-EssentialsHUD/releases/latest" data-i18n="dl">Download</a>
+    <a href="https://www.nexusmods.com/starfield/mods/19347">Nexus Mods</a>
+    <a href="https://github.com/atgrau/SF-EssentialsHUD">GitHub</a>
+  </div>
+</article>
+
+<article class="mod" style="--accent:#ff5a50">
+  <a class="poster" href="https://atgrau.github.io/SF-FastTravelRestrictions/"><img src="img/fasttravelrestrictions_en.jpg" data-poster="fasttravelrestrictions" width="1536" height="674" alt="Fast Travel Restrictions"></a>
+  <h2><a href="https://atgrau.github.io/SF-FastTravelRestrictions/">Fast Travel Restrictions</a></h2>
+  <p data-i18n="ftr">Skipping the walk, the takeoff or space travel can be charged in credits or health, or blocked. Five modes, from Permissive to Simulation.</p>
+  <p class="req" data-i18n="opt">SFSE optional</p>
+  <div class="links">
+    <a href="https://atgrau.github.io/SF-FastTravelRestrictions/" data-i18n="web">Website</a>
+    <a href="https://github.com/atgrau/SF-FastTravelRestrictions/releases/latest" data-i18n="dl">Download</a>
+    <a href="https://www.nexusmods.com/starfield/mods/9155">Nexus Mods</a>
+    <a href="https://github.com/atgrau/SF-FastTravelRestrictions">GitHub</a>
+  </div>
+</article>
+
+<article class="mod" style="--accent:#3fe08a">
+  <a class="poster" href="https://atgrau.github.io/SF-MealQuality/"><img src="img/mealquality_en.jpg" data-poster="mealquality" width="1536" height="674" alt="Meal Quality"></a>
+  <h2><a href="https://atgrau.github.io/SF-MealQuality/">Meal Quality</a></h2>
+  <p data-i18n="mq">Better food and drink keep you fed and hydrated for longer: 15, 30 or 60 minutes, by quality.</p>
+  <p class="req" data-i18n="no">SFSE not needed</p>
+  <div class="links">
+    <a href="https://atgrau.github.io/SF-MealQuality/" data-i18n="web">Website</a>
+    <a href="https://github.com/atgrau/SF-MealQuality/releases/latest" data-i18n="dl">Download</a>
+    <a href="https://github.com/atgrau/SF-MealQuality">GitHub</a>
+  </div>
+</article>
+
+<article class="mod" style="--accent:#f0a020">
+  <a class="poster" href="https://atgrau.github.io/SF-OutOfStock/"><img src="img/outofstock_en.jpg" data-poster="outofstock" loading="lazy" width="1536" height="674" alt="Out of Stock"></a>
+  <h2><a href="https://atgrau.github.io/SF-OutOfStock/">Out of Stock</a></h2>
+  <p data-i18n="oos">Vendors rarely stock resources, and trade them at twice the price. Explore, mine and build outposts to get what you need.</p>
+  <p class="req" data-i18n="no">SFSE not needed</p>
+  <div class="links">
+    <a href="https://atgrau.github.io/SF-OutOfStock/" data-i18n="web">Website</a>
+    <a href="https://github.com/atgrau/SF-OutOfStock/releases/latest" data-i18n="dl">Download</a>
+    <a href="https://github.com/atgrau/SF-OutOfStock">GitHub</a>
+  </div>
+</article>
+
+<!-- When its GitHub Pages site and its v1.0 release are published: point the poster and the title to
+     https://atgrau.github.io/SF-AchievementFriendly/ and uncomment the two links -->
+<article class="mod" style="--accent:#45c98b">
+  <a class="poster" href="https://github.com/atgrau/SF-AchievementFriendly"><img src="img/achievementfriendly_en.jpg" data-poster="achievementfriendly" loading="lazy" width="1536" height="674" alt="Achievement Friendly"></a>
+  <h2><a href="https://github.com/atgrau/SF-AchievementFriendly">Achievement Friendly</a></h2>
+  <p data-i18n="af">Keeps achievements enabled with the mods you authorize in a configurable list. Not a blanket unlocker.</p>
+  <p class="req" data-i18n="sfse">Requires SFSE and Address Library</p>
+  <div class="links">
+    <!-- <a href="https://atgrau.github.io/SF-AchievementFriendly/" data-i18n="web">Website</a> -->
+    <!-- <a href="https://github.com/atgrau/SF-AchievementFriendly/releases/latest" data-i18n="dl">Download</a> -->
+    <a href="https://github.com/atgrau/SF-AchievementFriendly">GitHub</a>
+  </div>
+</article>
+
+</main>
+
+<footer>
+  <span data-i18n="foot">Mods for Starfield by Albert Grau</span>
+  <span data-i18n="legal">Unofficial. Not affiliated with Bethesda Softworks.</span>
+</footer>
+
+<script>
+const I18N = {
+ "en": {
+  "title": "Starfield mods · Albert Grau",
+  "desc": "Starfield mods by Albert Grau: HUD, fast travel, food, vendors and achievements.",
+  "lead": "HUD, fast travel, food, vendors and achievements. Each mod is separate: install only the ones you want.",
+  "web": "Website", "dl": "Download",
+  "sfse": "Requires SFSE and Address Library", "opt": "SFSE optional", "no": "SFSE not needed",
+  "ehud": "Food, drink and rest left, aid effects, weight, suit protection, contraband and ship cargo, on your HUD.",
+  "ftr": "Skipping the walk, the takeoff or space travel can be charged in credits or health, or blocked. Five modes, from Permissive to Simulation.",
+  "mq": "Better food and drink keep you fed and hydrated for longer: 15, 30 or 60 minutes, by quality.",
+  "oos": "Vendors rarely stock resources, and trade them at twice the price. Explore, mine and build outposts to get what you need.",
+  "af": "Keeps achievements enabled with the mods you authorize in a configurable list. Not a blanket unlocker.",
+  "foot": "Mods for Starfield by Albert Grau",
+  "legal": "Unofficial. Not affiliated with Bethesda Softworks."
+ },
+ "es": {
+  "title": "Mods de Starfield · Albert Grau",
+  "desc": "Mods de Starfield de Albert Grau: HUD, viaje rápido, comida, vendedores y logros.",
+  "lead": "HUD, viaje rápido, comida, vendedores y logros. Cada mod es independiente: instala solo los que quieras.",
+  "web": "Web", "dl": "Descargar",
+  "sfse": "Requiere SFSE y Address Library", "opt": "SFSE opcional", "no": "No necesita SFSE",
+  "ehud": "Lo que te queda de comida, bebida y descanso, medicinas, peso, protección del traje, contrabando y carga de la nave, en tu HUD.",
+  "ftr": "Saltarte el viaje a pie, el despegue o el viaje espacial puede costarte créditos o salud, o estar bloqueado. Cinco modos, de Permisivo a Simulación.",
+  "mq": "La buena comida y bebida te mantiene alimentado e hidratado más tiempo: 15, 30 o 60 minutos, según la calidad.",
+  "oos": "Los vendedores casi no tienen recursos, y los compran y venden al doble de su precio. Explora, extrae y construye puestos para conseguir lo que necesitas.",
+  "af": "Mantiene los logros con los mods de una lista configurable: solo los que tú autorices.",
+  "foot": "Mods para Starfield de Albert Grau",
+  "legal": "No oficial. Sin relación con Bethesda Softworks."
+ },
+ "fr": {
+  "title": "Mods pour Starfield · Albert Grau",
+  "desc": "Mods pour Starfield par Albert Grau : HUD, voyage rapide, nourriture, vendeurs et succès.",
+  "lead": "HUD, voyage rapide, nourriture, vendeurs et succès. Chaque mod est indépendant : installez seulement ceux que vous voulez.",
+  "web": "Site web", "dl": "Télécharger",
+  "sfse": "Nécessite SFSE et Address Library", "opt": "SFSE facultatif", "no": "SFSE non requis",
+  "ehud": "Nourriture, boisson et repos restants, soins actifs, poids, protection de la combinaison, contrebande et soute, sur votre HUD.",
+  "ftr": "Sauter la marche, le décollage ou le voyage spatial peut vous coûter des crédits ou de la santé, ou être bloqué. Cinq modes, de Permissif à Simulation.",
+  "mq": "Mieux manger et mieux boire dure plus longtemps : 15, 30 ou 60 minutes, selon la qualité.",
+  "oos": "Les vendeurs n’ont presque plus de ressources, et les échangent au double du prix. Explorez, extrayez et bâtissez des avant-postes pour trouver ce qu’il vous faut.",
+  "af": "Conserve les succès avec les mods que vous autorisez dans une liste configurable. Pas un passe-droit.",
+  "foot": "Mods pour Starfield par Albert Grau",
+  "legal": "Non officiel. Sans lien avec Bethesda Softworks."
+ },
+ "de": {
+  "title": "Starfield-Mods · Albert Grau",
+  "desc": "Starfield-Mods von Albert Grau: HUD, Schnellreise, Essen, Händler und Erfolge.",
+  "lead": "HUD, Schnellreise, Essen, Händler und Erfolge. Jede Mod ist eigenständig: Installiere nur die, die du willst.",
+  "web": "Website", "dl": "Herunterladen",
+  "sfse": "Benötigt SFSE und Address Library", "opt": "SFSE optional", "no": "SFSE nicht nötig",
+  "ehud": "Restzeit von Essen, Trinken und Erholung, aktive Medizin, Gewicht, Anzugschutz, Schmuggelware und Schiffsfracht in deinem HUD.",
+  "ftr": "Wer den Fußweg, den Start oder die Raumreise überspringt, zahlt mit Credits oder Gesundheit – oder es ist gesperrt. Fünf Modi, von Freizügig bis Simulation.",
+  "mq": "Besseres Essen und Trinken hält länger an: 15, 30 oder 60 Minuten, je nach Qualität.",
+  "oos": "Händler haben kaum noch Ressourcen und handeln sie zum doppelten Preis. Erkunde, baue ab und errichte Außenposten, um zu bekommen, was du brauchst.",
+  "af": "Hält Erfolge mit den Mods aktiv, die du in einer konfigurierbaren Liste freigibst. Kein Freifahrtschein.",
+  "foot": "Mods für Starfield von Albert Grau",
+  "legal": "Inoffiziell. Keine Verbindung zu Bethesda Softworks."
+ },
+ "it": {
+  "title": "Mod per Starfield · Albert Grau",
+  "desc": "Mod per Starfield di Albert Grau: HUD, viaggio rapido, cibo, venditori e obiettivi.",
+  "lead": "HUD, viaggio rapido, cibo, venditori e obiettivi. Ogni mod è indipendente: installa solo quelle che vuoi.",
+  "web": "Sito web", "dl": "Scarica",
+  "sfse": "Richiede SFSE e Address Library", "opt": "SFSE facoltativo", "no": "SFSE non necessario",
+  "ehud": "Cibo, bevande e riposo rimasti, medicine attive, peso, protezione della tuta, contrabbando e carico della nave, nel tuo HUD.",
+  "ftr": "Saltare il tragitto a piedi, il decollo o il viaggio spaziale può costarti crediti o salute, oppure essere bloccato. Cinque modalità, da Permissiva a Simulazione.",
+  "mq": "Cibo e bevande migliori durano di più: 15, 30 o 60 minuti, in base alla qualità.",
+  "oos": "I venditori non hanno quasi più risorse, e le scambiano al doppio del prezzo. Esplora, estrai e costruisci avamposti per ottenere ciò che ti serve.",
+  "af": "Mantiene gli obiettivi con le mod che autorizzi in una lista configurabile. Non è un via libera a tutto.",
+  "foot": "Mod per Starfield di Albert Grau",
+  "legal": "Non ufficiale. Nessun legame con Bethesda Softworks."
+ }
+};
+function setLang(lang) {
+  const t = I18N[lang];
+  document.documentElement.lang = lang;
+  document.title = t.title;
+  document.querySelector('meta[name="description"]').content = t.desc;
+  document.querySelectorAll('[data-i18n]').forEach(e => { e.textContent = t[e.dataset.i18n]; });
+  document.querySelectorAll('[data-poster]').forEach(e => { e.src = 'img/' + e.dataset.poster + '_' + lang + '.jpg'; });
+  document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+}
+let saved = new URLSearchParams(location.search).get('lang');
+try { saved = saved || localStorage.getItem('lang'); } catch (e) {}
+const wanted = [saved, ...(navigator.languages || [])].filter(Boolean).map(l => l.slice(0, 2).toLowerCase());
+setLang(wanted.find(l => I18N[l]) || 'en');
+document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => {
+  setLang(b.dataset.lang);
+  // The mod sites share this origin, so they open in the same language. Fast Travel Restrictions uses its own key.
+  try { localStorage.setItem('lang', b.dataset.lang); localStorage.setItem('ftr-lang', b.dataset.lang); } catch (e) {}
+}));
+</script>
+</body>
+</html>
