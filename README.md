@@ -38,11 +38,11 @@ Vendors rarely stock resources, and trade them at twice the price. Explore, mine
 
 ## [Achievement Friendly](https://github.com/atgrau/SF-AchievementFriendly)
 
-[![Achievement Friendly](img/achievementfriendly_en.jpg)](https://github.com/atgrau/SF-AchievementFriendly)
+[![Achievement Friendly](img/achievementfriendly_en.jpg)](https://atgrau.github.io/SF-AchievementFriendly/)
 
 Keeps achievements enabled with the mods you authorize in a configurable list. Not a blanket unlocker. Requires SFSE and Address Library.
 
-[Source](https://github.com/atgrau/SF-AchievementFriendly)
+[Website](https://atgrau.github.io/SF-AchievementFriendly/) · [Source](https://github.com/atgrau/SF-AchievementFriendly)
 
 ## License
 
