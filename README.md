@@ -42,7 +42,7 @@ Vendors rarely stock resources, and trade them at twice the price. Explore, mine
 
 Keeps achievements enabled with the mods you authorize in a configurable list. Not a blanket unlocker. Requires SFSE and Address Library.
 
-[Website](https://atgrau.github.io/SF-AchievementFriendly/) · [Source](https://github.com/atgrau/SF-AchievementFriendly)
+[Website](https://atgrau.github.io/SF-AchievementFriendly/) · [Download](https://github.com/atgrau/SF-AchievementFriendly/releases/latest) · [Source](https://github.com/atgrau/SF-AchievementFriendly)
 
 ## License
 
