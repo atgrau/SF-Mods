@@ -16,7 +16,7 @@ Food, drink and rest left, aid effects, weight, suit protection, contraband and 
 
 [![Fast Travel Restrictions](img/fasttravelrestrictions_en.jpg)](https://atgrau.github.io/SF-FastTravelRestrictions/)
 
-Skipping the walk, the takeoff or space travel can be charged in credits or health, or blocked. Five modes, from Permissive to Simulation. SFSE is optional.
+Skipping the walk, the takeoff or space travel can be charged in credits or health, or blocked. Five modes, from Permissive to Simulation. SFSE and Address Library are optional.
 
 [Website](https://atgrau.github.io/SF-FastTravelRestrictions/) · [Download](https://github.com/atgrau/SF-FastTravelRestrictions/releases/latest) · [Nexus Mods](https://www.nexusmods.com/starfield/mods/9155) · [Source](https://github.com/atgrau/SF-FastTravelRestrictions)
 
